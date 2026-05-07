@@ -1,0 +1,43 @@
+# Local secrets / scratch
+*.local
+.env
+.env.*
+secrets/
+
+# Claude Code per-project local config
+.claude/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ruby tooling
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+
+# Build artifacts (we keep dist/ai_render.rbz checked in, ignore other generated files)
+build/
+*.log
+
+# SketchUp temp / runtime
+ai_render_capture_*.png
+ai_render_result_*.png
+ai_render_history/
+
+# Node (in case we add tooling later)
+node_modules/
+
+# Python (in case we add scripts later)
+__pycache__/
+*.pyc
+.venv/
